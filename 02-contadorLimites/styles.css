@@ -13,9 +13,9 @@ body{
 }
 
 .positivo{
-
+    color: greenyellow;
 }
 
 .limite{
-    
+    color: red;
 }

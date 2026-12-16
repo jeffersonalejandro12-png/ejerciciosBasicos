@@ -35,9 +35,9 @@ btnSumar.addEventListener("click", () => {
     if (contador < MAX){
         contador++;
         actualizarUI();
+        }
     else {
         actualizarUI(`Límite máximo alcanzado(${MAX})`);
-    }
     }
 });
 

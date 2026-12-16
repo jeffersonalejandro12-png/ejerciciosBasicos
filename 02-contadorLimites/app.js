@@ -29,6 +29,7 @@ btnRestar.addEventListener("click", () => {
 
 btnReiniciar.addEventListener("click", () => {
     contador = 0;
+    actualizarUI();
 });
 
 btnSumar.addEventListener("click", () => {

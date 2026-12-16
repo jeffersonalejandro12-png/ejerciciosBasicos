@@ -13,8 +13,8 @@ function actualizarUI(mensaje = ""){
     textoAviso.textContent = mensaje;
 
     //estados visuales con CSS
-    textoAviso.classList.toggle("positivo", contador > MIN && contador < MAX);
-    
+    // textoAviso.classList.toggle("positivo", contador > MIN && contador < MAX);
+    // texto
 }
 
 btnRestar.addEventListener("click", () => {

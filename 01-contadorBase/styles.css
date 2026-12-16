@@ -4,10 +4,10 @@ body {
     margin-top: 20rem;
 }
 
-#valor {
-    font-size: 10rem;
+#Valor {
+    font-size: 3rem;
     font-weight: bold;
-    margin: 4rem;
+    margin: 2rem;
 }
 
 button {

@@ -4,21 +4,41 @@ const textoValor = document.getElementById("valor");
 const btnRestar = document.getElementById("btn-restar");
 const btnReiniciar = document.getElementById("btn-reiniciar");
 const btnSumar = document.getElementById("btn-sumar");
+const textoAviso = document.getElementById("aviso");
 const MAX = 10;
 const MIN = 0;
 
-btnRestar.addEventListener("click", () => {
-    contador = contador -1;
+function actualizarUI(mensaje = ""){
     textoValor.textContent = contador;
+    textoAviso.textContent = mensaje;
 
+    //estados visuales con CSS
+    textoAviso.classList.toggle("positivo", contador > MIN && contador < MAX);
+    
+}
+
+btnRestar.addEventListener("click", () => {
+    if (contador > MIN) {
+        contador--;
+        actualizarUI();
+    }
+    else {
+        actualizarUI(`Límite mínimo alcanzado"(${MIN})`);
+    }
 });
 
 btnReiniciar.addEventListener("click", () => {
     contador = 0;
-    textoValor.textContent = contador;
 });
 
 btnSumar.addEventListener("click", () => {
-    contador = contador +1;
-    textoValor.textContent = contador;
+    if (contador < MAX){
+        contador++;
+        actualizarUI();
+    else {
+        actualizarUI(`Límite máximo alcanzado(${MAX})`);
+    }
+    }
 });
+
+actualizarUI();
